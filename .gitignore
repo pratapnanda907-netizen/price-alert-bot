@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+venv/
+.env
+watchlist.json
+price_history.csv
